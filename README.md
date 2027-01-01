@@ -1,35 +1,43 @@
-# Rajmendra Deep Rawat
+<a href="https://rajmendra.vercel.app"><img src="https://rajmendra.vercel.app/og.png" alt="Rajmendra: Lead Engineer. I build systems banks and governments trust." width="100%"></a>
 
-👨‍💻 **Full-Stack Developer | Tech Enthusiast | Gamer**
+### Hi, I'm Rajmendra 👋
 
-## About Me
+**Staff Engineer & Team Lead at Emirates NBD** · founding engineer at [Forma](https://www.joinforma.com) · Dubai, UAE
 
-With an extensive 13-year journey in the dynamic realm of technology, Specializing in a wide array of technologies, I have honed my skills in **Node.js**, **React.js**, **MongoDB**, **PostgreSQL**, and **Next.js**. My journey also includes the exploration of diverse technologies, such as Angular, React Native, MS SQL, Express, GCP, AWS, and Kafka.
+14+ years building event-driven systems on **Kafka** for banks, government healthcare and startups. I lead teams of up to 8 and still ship production code every week.
 
-## Professional Journey
-
-My journey reflects a commitment to continuous learning and adaptation, bringing cutting-edge solutions to the digital landscape. I consider technology as an art—a canvas for finding elegant solutions to complex problems.
-
-## Expertise
-
-- **Web Development:** Crafting innovative and scalable solutions for responsive web applications.
-- **Backend Systems:** Building robust backend systems using Node.js and MongoDB.
-- **Mobile Apps:** Developing engaging mobile apps with React Native.
-
-## Passion for Gaming 🎮
-
-My passion extends into the gaming world, where I find adventure and strategy, fueling creativity and problem-solving skills in unexpected ways. This unique dimension adds flair to my work, enabling me to approach challenges with a fresh perspective.
-
-## Digital Influencer 📱
-
-Outside development, I've ventured into social media, sharing tech insights and tips as a digital influencer. Bridging the gap between technology and users, my aim is to make complex concepts more accessible, creating a space where innovation meets everyday life.
-
-## Join Me on the Journey!
-
-Join me on a journey of innovation and exploration as we push the boundaries of technology, create immersive gaming experiences, and inspire others in the digital space. Let's build, play, and influence the future together! 🚀
+<p>
+  <a href="https://rajmendra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rajmendra.vercel.app-7c3aed?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/rajmendra/"><img src="https://img.shields.io/badge/LinkedIn-rajmendra-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://rajmendra.vercel.app/Rajmendra-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-db2777?style=for-the-badge" alt="Resume"></a>
+</p>
 
 ---
 
-*Feel free to connect and explore the world of technology with me!*
+#### 🚀 Live products I've built
 
-[LinkedIn](https://www.linkedin.com/in/rajmendra) | [Twitter](https://twitter.com/TechnoGrinder)
+| Product | What it does |
+|---|---|
+| [**RoundOne**](https://getroundone.com) | Practise a job interview abroad with a real, verified interviewer, then get a written scorecard. AI matches each candidate with the right interviewer. |
+| [**TradingTicks**](https://tradingticks.app) | Charting platform for traders: live market data, indicators, order-flow footprint candles, a liquidity heatmap and a strategy tester. |
+| **Orbit HR** | All-in-one HR platform with an AI copilot: attendance, leave, payslips, performance, onboarding, documents and e-signatures. |
+
+#### 🏦 What I work on
+
+- **Banking integration on Kafka** at Emirates NBD: event-driven services with an outbox, idempotent retries and OAuth 2.0 / JWT behind a 3Scale gateway
+- **AI services for core banking** in Node.js and Python, on AWS Lambda and EC2
+- **Revenue analytics** that spots sales declines for large clients and helps win the revenue back
+- **Dubai Now** health services for Dubai Health Authority: Node.js / TypeScript microservices, Playwright release gates
+- **AI engineering agents**: a GPT-powered PR review agent, commit analyser and CI/CD intelligence agent (+40% developer productivity)
+
+#### 🛠️ Stack
+
+`Node.js` `TypeScript` `Python` `Kafka` `MongoDB` `PostgreSQL` `React` `Angular` `Next.js` `Microservices` `JWT` `OAuth 2.0` `AWS` `Azure` `Docker` `Kubernetes` `GitHub Actions` `Playwright`
+
+#### 📈 Impact
+
+**30%** faster deployments at Emirates NBD · **25%** faster releases at Dubai Health Authority · **40%** developer productivity from AI agents · **90%** test coverage at TechTory
+
+---
+
+<sub>Try the live system diagram and PR review agent on my <a href="https://rajmendra.vercel.app">portfolio</a>.</sub>
